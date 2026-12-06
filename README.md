@@ -2,6 +2,26 @@
 
 Lead-generation platform for a (fictional) German residential property acquisition company. Not a marketplace: owners submit property details, the acquisition team reviews them in an admin dashboard.
 
+**Live demo:** https://huurbaken-inky.vercel.app · **Admin:** https://huurbaken-inky.vercel.app/admin/login (the login page shows a demo account with a one-click "Auto login" button).
+
+## About the project
+
+Huurbaken buys rented residential property in Germany directly from owners. Visitors fill in a short multi-step form (property type, address, rental situation, contact details); each submission becomes a lead. The acquisition team signs in to the admin dashboard to review leads, change their status, add notes, read contact messages, export data and see analytics. The public site is bilingual (Dutch default, English) and built for speed and accessibility (Lighthouse 100 on public pages, measured locally).
+
+## Screenshots
+
+| Home | Sell your property (form) |
+| --- | --- |
+| ![Home](docs/screenshots/home.png) | ![Sell form](docs/screenshots/sell-property-form.png) |
+
+| How it works | Admin login |
+| --- | --- |
+| ![How it works](docs/screenshots/how-it-works.png) | ![Admin login](docs/screenshots/admin-login.png) |
+
+| Admin dashboard | Admin leads |
+| --- | --- |
+| ![Dashboard](docs/screenshots/admin-dashboard.png) | ![Leads](docs/screenshots/admin-leads.png) |
+
 | Part                      | Path              | Stack                                                                                                    |
 | ------------------------- | ----------------- | -------------------------------------------------------------------------------------------------------- |
 | Web (public site + admin) | `apps/web`        | Next.js App Router, TypeScript, Tailwind v4, next-intl (nl default, en), React Hook Form + Zod, Recharts |
