@@ -48,7 +48,23 @@ Imprint/privacy pages are templates; company details are marked "to be completed
 
 ## Brand identity
 
-- **Logo (SVG):** `apps/web/public/brand/logo-dark.svg` (for light backgrounds), `logo-light.svg` (for dark backgrounds), `logo-mark.svg` (symbol only). **Favicon:** `apps/web/src/app/icon.svg`.
-- **Colors:** Forest Green `#173D32`, Warm Ivory `#E9E3D5`, Soft Sand `#C6A77A`, Off White `#F7F6F2`, Charcoal `#242B27`, Muted Gray `#777E78`.
-- **Fonts:** DM Serif Display (headings), Inter (body) — loaded via `next/font`.
+![Huurbaken logo](apps/web/public/brand/logo-dark.svg)
+
+- **Logo files (SVG):** `apps/web/public/brand/logo-dark.svg` (for light backgrounds), `logo-light.svg` (for dark backgrounds), `logo-mark.svg` (symbol only). PNG marks: `logo-mark-512.png`, `icon-192.png`, `icon-512.png`.
+- **Favicon:** `apps/web/src/app/icon.svg` (plus `apple-icon.png`, served automatically by Next.js).
+- **Color codes (Terracotta theme):**
+
+| Role              | Name         | Hex       |
+| ----------------- | ------------ | --------- |
+| Brand / primary   | Terracotta   | `#B8512F` |
+| Brand hover       | Deep Clay    | `#9D4125` |
+| Brand soft tint   | Soft Peach   | `#F3D5B8` |
+| Background        | Cream        | `#F7ECE0` |
+| Surface           | Sand         | `#EFDCC6` |
+| Text / dark       | Ink          | `#3A2418` |
+| Dark surface      | Ink Deep     | `#2A1A11` |
+| Muted text        | Muted Clay   | `#85634F` |
+| Borders           | Line         | `#E4CDB8` |
+
+- **Fonts:** Cormorant Garamond (headings, weight 500) and Jost (body and UI), both loaded through `next/font`.
 - Details: `docs/design-system.md`.

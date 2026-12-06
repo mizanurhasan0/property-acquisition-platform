@@ -1,5 +1,5 @@
 {
-  "installCommand": "cd ../.. && npm install",
+  "installCommand": "cd ../.. && npm install --include=dev",
   "buildCommand": "cd ../.. && npm run build:shared",
   "rewrites": [{ "source": "/(.*)", "destination": "/api" }]
 }
