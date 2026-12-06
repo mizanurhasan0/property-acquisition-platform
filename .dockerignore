@@ -1,0 +1,14 @@
+# Keep secrets, build output and other apps out of every Docker build context.
+**/node_modules
+**/dist
+**/.next
+**/.env
+**/.env.*
+!**/.env.example
+**/*.log
+**/.DS_Store
+.git
+apps/web/src
+apps/web/public
+apps/api/src/tests
+docs

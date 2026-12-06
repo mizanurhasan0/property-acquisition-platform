@@ -1,0 +1,65 @@
+{
+  "header": {
+    "title": "Over Huurbaken",
+    "intro": "Wij kopen verhuurde woningen in Duitsland rechtstreeks van eigenaren. Hieronder leest u hoe wij werken en welke uitgangspunten wij hanteren."
+  },
+  "approach": {
+    "title": "Een koper, geen platform",
+    "p1": "Huurbaken is geen marktplaats en publiceert geen woningaanbod. Wij zijn een partij die verhuurde woningen wil kopen. Daardoor spreekt u rechtstreeks met degene die uw woning overweegt.",
+    "p2": "Dit is hoe wij ons willen gedragen: zorgvuldig, voorspelbaar en met respect voor uw woning en voor de huurders die er wonen."
+  },
+  "principles": {
+    "title": "Onze uitgangspunten",
+    "items": {
+      "direct": {
+        "title": "Rechtstreeks",
+        "text": "Wij werken zonder tussenpersonen. U weet altijd met wie u spreekt en namens wie."
+      },
+      "transparent": {
+        "title": "Transparant",
+        "text": "Wij leggen uit wat we doen en waarom. Onzekerheden benoemen wij liever dan dat wij ze wegpraten."
+      },
+      "personal": {
+        "title": "Persoonlijk",
+        "text": "Elke woning en elke eigenaar heeft een eigen situatie. Wij luisteren eerst."
+      },
+      "careful": {
+        "title": "Zorgvuldig",
+        "text": "Wij vragen alleen de gegevens die wij nodig hebben en gaan er vertrouwelijk mee om."
+      },
+      "respectful": {
+        "title": "Respectvol voor huurders",
+        "text": "Bestaande huurrelaties zijn een uitgangspunt, geen obstakel."
+      },
+      "noPressure": {
+        "title": "Zonder druk",
+        "text": "U bepaalt of en wanneer u verder gaat. Een gesprek verplicht tot niets."
+      }
+    }
+  },
+  "scope": {
+    "title": "Wat wij wel en niet doen",
+    "do": {
+      "title": "Wel",
+      "items": [
+        "Verhuurde woningen in Duitsland beoordelen en daar persoonlijk over in gesprek gaan",
+        "Uw gegevens vertrouwelijk behandelen",
+        "Duidelijk zijn over vervolgstappen"
+      ]
+    },
+    "dont": {
+      "title": "Niet",
+      "items": [
+        "Woningen te koop aanbieden aan derden",
+        "Prijzen of termijnen beloven vóór een beoordeling",
+        "Juridisch of fiscaal advies geven"
+      ]
+    },
+    "note": "Voor juridische en fiscale vragen raden wij aan een notaris of onafhankelijk adviseur te raadplegen."
+  },
+  "cta": {
+    "title": "Benieuwd of uw woning past?",
+    "text": "Deel de gegevens van uw woning. Het is vrijblijvend.",
+    "button": "Bespreek uw woning"
+  }
+}

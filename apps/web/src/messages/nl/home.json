@@ -1,0 +1,159 @@
+{
+  "hero": {
+    "text": "Huurbaken koopt verhuurde woningen in Duitsland rechtstreeks van eigenaren. U spreekt met een persoon, niet met een platform, en u beslist zelf of en wanneer u verder gaat.",
+    "imageAlt": "Gevel van een woongebouw met lichte pilasters en balkons met smeedijzeren hekwerk",
+    "lines": ["Uw verhuurde", "woning, direct", "gekocht."]
+  },
+  "trust": {
+    "title": "Eén aanspreekpunt, van eerste bericht tot beslissing.",
+    "intro": "Wij zijn geen makelaarsplatform en publiceren geen woningaanbod. Huurbaken is een koper. Dat maakt het proces korter en de afspraken overzichtelijker.",
+    "items": {
+      "direct": {
+        "title": "Directe aankoop",
+        "text": "Wij kopen zelf. Er staat geen tussenpersoon tussen u en de partij die uw woning overneemt."
+      },
+      "transparent": {
+        "title": "Transparantie",
+        "text": "U weet wat wij doen, wat wij van u vragen en wat de volgende stap is. Zonder verrassingen achteraf."
+      },
+      "personal": {
+        "title": "Persoonlijk contact",
+        "text": "Een vast aanspreekpunt dat uw situatie kent en uw vragen rustig beantwoordt."
+      }
+    }
+  },
+  "benefits": {
+    "items": {
+      "contact": {
+        "title": "Direct contact",
+        "text": "Rechtstreeks overleg met de koper. Geen schakels waar informatie verloren gaat."
+      },
+      "clarity": {
+        "title": "Heldere communicatie",
+        "text": "Begrijpelijke taal, duidelijke vervolgstappen en tijdige terugkoppeling."
+      },
+      "guidance": {
+        "title": "Persoonlijke begeleiding",
+        "text": "Wij nemen de tijd voor uw situatie, ook als u eerst alleen wilt verkennen."
+      },
+      "process": {
+        "title": "Eenvoudig proces",
+        "text": "Een korte aanmelding vooraf. Verdere documenten vragen wij pas wanneer ze nodig zijn."
+      }
+    }
+  },
+  "steps": {
+    "title": "In vier stappen van aanmelding naar gesprek",
+    "intro": "Elke stap is vrijblijvend. U kunt op elk moment stoppen.",
+    "link": "Het proces in detail",
+    "items": {
+      "share": {
+        "title": "Deel uw woninggegevens",
+        "text": "Vul het formulier in met de belangrijkste kenmerken van uw woning en de huursituatie."
+      },
+      "review": {
+        "title": "Wij beoordelen uw woning",
+        "text": "Wij bekijken de gegevens zorgvuldig en toetsen of de woning past binnen onze aankoopcriteria."
+      },
+      "contact": {
+        "title": "Persoonlijk contact",
+        "text": "Wij nemen contact met u op via de weg die u heeft aangegeven, om vragen door te nemen."
+      },
+      "explore": {
+        "title": "Mogelijkheden verkennen",
+        "text": "Samen kijken we welke vervolgstappen mogelijk zijn. U bepaalt het tempo."
+      }
+    }
+  },
+  "types": {
+    "title": "Welke woningen wij overwegen",
+    "intro": "Wij zijn geïnteresseerd in verhuurde woningen in Duitsland. Twijfelt u of uw woning past? Deel de gegevens en wij laten het u weten.",
+    "items": {
+      "apartments": {
+        "title": "Appartementen",
+        "text": "Verhuurde appartementen, afzonderlijk of meerdere eenheden binnen één gebouw."
+      },
+      "houses": {
+        "title": "Woonhuizen",
+        "text": "Verhuurde eengezinswoningen en andere huizen met een lopende huurovereenkomst."
+      },
+      "buildings": {
+        "title": "Woongebouwen",
+        "text": "Meergezinswoningen en complete woongebouwen met meerdere huurders."
+      },
+      "other": {
+        "title": "Anders",
+        "text": "Een gemengd object of een woning die in geen van de categorieën past? Vertel ons erover, wij kijken er persoonlijk naar."
+      }
+    },
+    "hint": "Kies een type om het formulier met uw keuze te openen."
+  },
+  "why": {
+    "title": "Waarom Huurbaken",
+    "items": {
+      "professional": {
+        "title": "Professionele aanpak",
+        "text": "Zorgvuldig, sober en gericht op een goede uitkomst voor beide partijen. Zonder druk en zonder verkooppraatjes."
+      }
+    },
+    "intro": "Een koper die zelf aan tafel zit: zorgvuldig, helder en zonder haast.",
+    "badge": "vrijblijvend · persoonlijk · direct · "
+  },
+  "faq": {
+    "title": "Veelgestelde vragen",
+    "disclaimer": "Deze antwoorden zijn algemene informatie en geen juridisch advies. Raadpleeg voor uw situatie altijd een notaris of onafhankelijk adviseur.",
+    "items": {
+      "rented": {
+        "q": "Kan ik een verhuurde woning verkopen?",
+        "a": "Ja. Een woning mag in Duitsland worden verkocht terwijl zij is verhuurd. Dat is precies het type woning waarin Huurbaken geïnteresseerd is. Welke voorwaarden in uw situatie gelden, bespreekt u het beste met een notaris of adviseur."
+      },
+      "tenants": {
+        "q": "Moeten huurders vertrekken?",
+        "a": "In de regel niet. Volgens de Duitse hoofdregel „Kauf bricht nicht Miete” (§ 566 BGB) treedt de koper in de bestaande huurovereenkomst. De huur loopt dus door onder dezelfde voorwaarden. Uitzonderingen zijn mogelijk, laat u zich daarom per situatie adviseren."
+      },
+      "process": {
+        "q": "Hoe verloopt het proces?",
+        "a": "U deelt via het formulier de gegevens van uw woning. Wij beoordelen die en nemen persoonlijk contact met u op. Daarna verkennen we samen of een vervolg zinvol is. Een eventuele verkoop verloopt altijd via een notariële akte."
+      },
+      "binding": {
+        "q": "Is het insturen van woninggegevens bindend?",
+        "a": "Nee. Het insturen van gegevens is vrijblijvend en verplicht u tot niets. Ook wij doen er geen toezeggingen mee. Pas wanneer u zelf besluit verder te gaan en afspraken schriftelijk zijn vastgelegd, ontstaan er verplichtingen."
+      },
+      "after": {
+        "q": "Wat gebeurt er na het insturen?",
+        "a": "U krijgt een bevestiging met een referentienummer. Wij bekijken uw gegevens en nemen contact met u op via de contactwijze die u heeft gekozen. Wij noemen vooraf geen prijzen of termijnen, omdat die van de woning en de situatie afhangen."
+      }
+    }
+  },
+  "closing": {
+    "title": "Wilt u eerst eens van gedachten wisselen?",
+    "text": "Deel de gegevens van uw woning. Wij nemen contact met u op voor een rustig, persoonlijk gesprek. Zonder verplichtingen.",
+    "button": "Bespreek uw woning",
+    "secondary": "Of stel uw vraag via contact"
+  },
+  "marquee": {
+    "label": "Onze uitgangspunten"
+  },
+  "quickStart": {
+    "progress": "Stap {current} van {total}",
+    "typeQuestion": "Wat voor woning heeft u?",
+    "types": {
+      "apartment": "Appartement",
+      "house": "Woonhuis",
+      "multi_family": "Woongebouw",
+      "other": "Anders"
+    },
+    "postalQuestion": "In welke postcode ligt de woning?",
+    "postalLabel": "Duitse postcode (5 cijfers)",
+    "postalPlaceholder": "bijv. 10115",
+    "postalError": "Voer een geldige postcode in van 5 cijfers.",
+    "next": "Volgende",
+    "back": "Terug",
+    "doneTitle": "Bijna klaar",
+    "doneText": "Rond uw aanmelding af in het volledige formulier. Uw keuzes nemen wij over.",
+    "summaryType": "Type woning",
+    "summaryPostal": "Postcode",
+    "cta": "Naar het formulier",
+    "note": "Vrijblijvend. Hier wordt niets verzonden; uw gegevens worden pas verstuurd wanneer u het formulier zelf indient."
+  }
+}

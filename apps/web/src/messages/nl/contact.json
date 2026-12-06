@@ -1,0 +1,38 @@
+{
+  "meta": {
+    "title": "Contact",
+    "description": "Neem contact op met Huurbaken. Heeft u een verhuurde woning die u wilt verkopen? Dan is het aanvraagformulier de beste route."
+  },
+  "intro": {
+    "eyebrow": "Contact",
+    "title": "Neem contact met ons op",
+    "lead": "Heeft u een algemene vraag over Huurbaken of onze werkwijze? Stuur ons een bericht. Wij lezen elk bericht persoonlijk en reageren per e-mail. Alle velden zijn verplicht."
+  },
+  "aside": {
+    "fastTitle": "Wilt u een woning verkopen?",
+    "fastText": "Dan is het aanvraagformulier de beste route: zo hebben wij de gegevens die nodig zijn om gericht te reageren.",
+    "fastLink": "Naar het aanvraagformulier",
+    "detailsTitle": "Contactgegevens",
+    "detailsText": "Heeft u een aanvraag ingediend of een bericht gestuurd, dan ontvangt u onze contactgegevens in ons antwoord. Op deze pagina vermelden wij bewust geen telefoonnummers of adressen."
+  },
+  "form": {
+    "name": "Naam",
+    "email": "E-mailadres",
+    "subject": "Onderwerp",
+    "message": "Bericht",
+    "messageHint": "Minimaal 10 tekens. Deel geen gevoelige gegevens zoals bankrekeningnummers.",
+    "privacyLabel": "Ik heb de <link>privacyverklaring</link> gelezen en ga ermee akkoord dat Huurbaken mijn gegevens verwerkt om mijn bericht te beantwoorden.",
+    "submit": "Bericht verzenden",
+    "submitting": "Bezig met verzenden…"
+  },
+  "status": {
+    "successTitle": "Bedankt voor uw bericht",
+    "successText": "Wij hebben uw bericht ontvangen en komen er per e-mail bij u op terug.",
+    "another": "Nog een bericht sturen",
+    "errorTitle": "Uw bericht is niet verzonden",
+    "network": "Wij konden de server niet bereiken. Controleer uw internetverbinding en probeer het opnieuw.",
+    "server": "Er is een technische fout opgetreden. Probeer het opnieuw.",
+    "rateLimit": "U hebt in korte tijd veel berichten verstuurd. Wacht even en probeer het opnieuw.",
+    "validation": "Enkele gegevens zijn niet geaccepteerd. Controleer de gemarkeerde velden."
+  }
+}

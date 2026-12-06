@@ -1,0 +1,23 @@
+{
+  "siteName": "Huurbaken",
+  "home": {
+    "title": "Huurbaken | Direct acquisition of rented residential property in Germany",
+    "description": "Huurbaken buys rented residential property in Germany directly from owners. Personal contact, clear communication and a non-binding first conversation."
+  },
+  "about": {
+    "title": "About",
+    "description": "How Huurbaken works and what we stand for: direct acquisition, transparent communication and personal guidance."
+  },
+  "howItWorks": {
+    "title": "How it works",
+    "description": "Four steps from your property details to a personal conversation. Non-binding, clear and without intermediaries."
+  },
+  "privacy": {
+    "title": "Privacy policy",
+    "description": "Which personal data Huurbaken processes, why, for how long and which rights you have under the GDPR."
+  },
+  "legal": {
+    "title": "Legal notice",
+    "description": "Provider and company details of Huurbaken."
+  }
+}

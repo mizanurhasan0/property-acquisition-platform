@@ -1,0 +1,127 @@
+{
+  "demoBanner": {
+    "title": "Demonstration website",
+    "text": "Huurbaken is a fictional company and this website is a demonstration. The details on this page are placeholders, not real company data."
+  },
+  "updated": "Last updated: {date}",
+  "toc": "On this page",
+  "legalNotice": {
+    "title": "Legal notice",
+    "intro": "Information about the provider of this website, modelled on German law (including § 5 DDG). All values are demo data.",
+    "providerTitle": "Provider",
+    "fields": {
+      "entity": "Legal entity",
+      "address": "Registered address",
+      "representative": "Authorised representative(s)",
+      "register": "Commercial register and number",
+      "vat": "VAT identification number",
+      "email": "Email address",
+      "phone": "Telephone number",
+      "responsible": "Responsible for content"
+    },
+    "sections": {
+      "liability": {
+        "title": "Liability for content",
+        "body": [
+          "The content of this website has been compiled with care. We cannot, however, guarantee its accuracy, completeness or timeliness.",
+          "The information on this website is general in nature and does not constitute legal, tax or financial advice or a binding offer."
+        ]
+      },
+      "links": {
+        "title": "External links",
+        "body": [
+          "Where this website links to external websites, we are not responsible for their content."
+        ]
+      },
+      "copyright": {
+        "title": "Copyright and imagery",
+        "body": [
+          "The texts and images on this website are protected. Reuse is only permitted with prior consent, unless a statutory exception applies.",
+          "Facade photographs: Pexels licence; photographers Pixabay, Image Hunter, Ulkar Batista and Henry Acevedo."
+        ]
+      },
+      "dispute": {
+        "title": "Dispute resolution",
+        "body": [
+          "We are neither willing nor obliged to take part in dispute resolution proceedings before a consumer arbitration board (§ 36 VSBG). This is a demo statement."
+        ]
+      }
+    }
+  },
+  "privacy": {
+    "title": "Privacy policy",
+    "intro": "We process personal data with care and in accordance with the General Data Protection Regulation (GDPR). Below you can read which data we process, why, and which rights you have.",
+    "sections": {
+      "controller": {
+        "title": "1. Controller",
+        "body": [
+          "The controller is {entity}, {address}.",
+          "Contact for privacy questions: {email}, or via the contact page."
+        ]
+      },
+      "data": {
+        "title": "2. Data we process",
+        "body": [
+          "When you complete the property form we process: your name, email address, telephone number and contact preference; details about the property (address, type, size, year of construction, condition, rental situation and your own notes); and, if you upload them, photos and documents (for example PDF files).",
+          "When you use the contact form we process your name, email address, optionally your telephone number and the content of your message.",
+          "When you visit the website, our hosting provider processes technical data such as IP address, time and requested page in server logs. We do not use analytics or tracking services."
+        ]
+      },
+      "purposes": {
+        "title": "3. Purposes and legal basis",
+        "body": [
+          "We use your data to assess your enquiry, to contact you and to answer your questions. The legal basis is taking pre-contractual steps at your request (Art. 6(1)(b) GDPR) and our legitimate interest in handling enquiries properly (Art. 6(1)(f) GDPR).",
+          "We process server logs for the security and stability of the website on the basis of our legitimate interest."
+        ]
+      },
+      "processors": {
+        "title": "4. Recipients and processors",
+        "body": [
+          "We use service providers who process data on our behalf under a data processing agreement:",
+          "MongoDB Atlas (storage of enquiries and messages), Cloudinary (storage of uploaded photos and documents), Resend (sending emails, such as the confirmation and notifications to our team) and a hosting provider for the website and the server. The locations and regions of these parties may differ per configuration.",
+          "We do not sell your data and do not share it with third parties for advertising purposes."
+        ]
+      },
+      "transfers": {
+        "title": "5. Transfers outside the EEA",
+        "body": [
+          "If a processor handles data outside the European Economic Area, this only happens with appropriate safeguards, such as the European Commission's standard contractual clauses."
+        ]
+      },
+      "retention": {
+        "title": "6. Retention",
+        "body": [
+          "We do not keep your data longer than necessary for the purposes for which it was collected. As demo values we apply: enquiries and related files for at most 24 months after completion, contact messages for at most 12 months, server logs for at most 30 days, unless a statutory retention duty provides otherwise."
+        ]
+      },
+      "rights": {
+        "title": "7. Your rights",
+        "body": [
+          "You have the right of access, rectification, erasure, restriction of processing, data portability and objection to processing based on legitimate interest. You may withdraw any consent at any time with effect for the future.",
+          "To exercise these rights, contact us via the contact page. You also have the right to lodge a complaint with a data protection supervisory authority."
+        ]
+      },
+      "security": {
+        "title": "8. Security",
+        "body": [
+          "We take appropriate technical and organisational measures, including encrypted connections (HTTPS) and restricted access to data."
+        ]
+      },
+      "cookies": {
+        "title": "9. Cookies and local storage",
+        "body": [
+          "For visitors, this website uses no cookies and no tracking, analytics or marketing technologies. That is why we do not show a cookie banner.",
+          "While you complete the property form, your browser temporarily keeps a draft of your input in the session storage (sessionStorage) of that tab, so you do not lose anything when reloading. This data does not leave your device and disappears when you close the tab or submit the form.",
+          "Only staff who sign in to the admin area receive a strictly necessary session cookie (hb_session, HttpOnly). Visitors do not receive this cookie."
+        ]
+      },
+      "changes": {
+        "title": "10. Changes",
+        "body": [
+          "We may update this privacy policy when necessary. The current version is always available on this page."
+        ]
+      }
+    }
+  },
+  "fictionalSuffix": "fictional demo company"
+}

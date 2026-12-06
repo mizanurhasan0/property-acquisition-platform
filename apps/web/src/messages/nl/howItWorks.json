@@ -1,0 +1,60 @@
+{
+  "header": {
+    "title": "Hoe het werkt",
+    "intro": "Van uw eerste aanmelding tot een persoonlijk gesprek in vier overzichtelijke stappen. Elke stap is vrijblijvend."
+  },
+  "steps": {
+    "share": {
+      "title": "Deel uw woninggegevens",
+      "text": "U vult een kort formulier in met het adres, het type woning, de huursituatie en uw contactgegevens. Foto's en documenten zijn optioneel en kunt u later toevoegen.",
+      "you": "Uw taak: de basisgegevens invullen. Dat kost enkele minuten."
+    },
+    "review": {
+      "title": "Wij beoordelen uw woning",
+      "text": "Wij bestuderen de gegevens en toetsen die aan onze aankoopcriteria. Wij vragen alleen om meer informatie als dat nodig is.",
+      "you": "Uw taak: niets. Wij nemen contact op als wij iets moeten weten."
+    },
+    "contact": {
+      "title": "Persoonlijk contact",
+      "text": "Wij nemen contact met u op via e-mail of telefoon, zoals u heeft aangegeven. In dat gesprek is ruimte voor al uw vragen.",
+      "you": "Uw taak: uw vragen en wensen delen."
+    },
+    "explore": {
+      "title": "Mogelijkheden verkennen",
+      "text": "Samen bekijken we of een vervolg zinvol is en hoe dat eruit zou zien. U bepaalt of en wanneer u verder gaat.",
+      "you": "Uw taak: beslissen op uw eigen tempo."
+    }
+  },
+  "stepLabel": "Stap {number}",
+  "expect": {
+    "title": "Goed om te weten",
+    "items": {
+      "binding": {
+        "title": "Vrijblijvend",
+        "text": "Het insturen van gegevens verplicht u tot niets en verplicht ons ook tot niets."
+      },
+      "tenancy": {
+        "title": "Bestaande huurovereenkomsten",
+        "text": "In Duitsland geldt in de regel „Kauf bricht nicht Miete” (§ 566 BGB): de koper neemt de lopende huurovereenkomst over. Huurders hoeven dus niet te vertrekken."
+      },
+      "notary": {
+        "title": "Notaris",
+        "text": "Een koop van onroerend goed in Duitsland verloopt via een notariële akte. Wij raden u aan zich vooraf te laten informeren door een notaris of adviseur."
+      },
+      "nopromises": {
+        "title": "Geen vooraf beloofde prijzen of termijnen",
+        "text": "Die hangen af van de woning en uw situatie. Wij noemen ze pas wanneer wij uw woning hebben beoordeeld."
+      }
+    },
+    "disclaimer": "Deze pagina is algemene informatie en geen juridisch advies."
+  },
+  "cta": {
+    "title": "Klaar om te beginnen?",
+    "text": "De aanmelding duurt enkele minuten.",
+    "button": "Bespreek uw woning"
+  },
+  "timeline": {
+    "title": "Vier stappen, geen verrassingen.",
+    "intro": "Elke stap is vrijblijvend. U kunt op elk moment stoppen."
+  }
+}

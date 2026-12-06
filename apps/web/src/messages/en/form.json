@@ -1,0 +1,275 @@
+{
+  "meta": {
+    "title": "Sell your rented property",
+    "description": "Tell us about your rented property in a few minutes. We review every request carefully and contact you personally."
+  },
+  "intro": {
+    "eyebrow": "Submit a request",
+    "title": "Tell us about your rented property",
+    "lead": "In eight short steps you tell us which property it is. We review your details personally and then get in touch with you.",
+    "points": {
+      "free": "Free and non-binding",
+      "time": "A few minutes",
+      "personal": "Reviewed personally"
+    }
+  },
+  "progress": {
+    "label": "Progress of your request",
+    "stepOf": "Step {current} of {total}",
+    "stepsLabel": "Steps"
+  },
+  "steps": {
+    "type": {
+      "short": "Type",
+      "title": "What kind of property is it?",
+      "description": "Pick the type that fits best. Not sure? Choose 'Other'."
+    },
+    "location": {
+      "short": "Location",
+      "title": "Where is the property located?",
+      "description": "The address of the property you would like to sell."
+    },
+    "details": {
+      "short": "Details",
+      "title": "Property details",
+      "description": "A rough indication is enough. We will go through exact figures together later."
+    },
+    "rental": {
+      "short": "Rental",
+      "title": "Rental situation",
+      "description": "We only acquire properties that are rented out."
+    },
+    "ownership": {
+      "short": "Ownership",
+      "title": "In what capacity do you own the property?",
+      "description": "This helps us prepare the next steps properly."
+    },
+    "contact": {
+      "short": "Contact",
+      "title": "How can we reach you?",
+      "description": "Your details are treated confidentially.",
+      "privacyNote": "We only use your details to handle your request. We never share them with third parties for advertising."
+    },
+    "additional": {
+      "short": "Additional",
+      "title": "Additional information",
+      "description": "Everything on this page is optional. Photos and documents do help us form a good picture faster."
+    },
+    "review": {
+      "short": "Review",
+      "title": "Review and submit your request",
+      "description": "Check your details one last time. Use 'Edit' to change any section."
+    }
+  },
+  "nav": {
+    "previous": "Previous",
+    "next": "Next",
+    "backToReview": "Back to summary",
+    "submit": "Submit request",
+    "submitting": "Submitting…",
+    "uploadsPending": "Please wait for all files to finish uploading, or remove them.",
+    "uploadsFailed": "Not all files were uploaded. Try again, remove them, or press \"Next\" once more to continue without these files."
+  },
+  "fields": {
+    "street": "Street",
+    "houseNumber": "House number",
+    "postalCode": "Postal code",
+    "postalCodeHint": "Five digits, for example 10115.",
+    "city": "City",
+    "country": "Country",
+    "livingArea": "Living area",
+    "livingAreaHint": "Total in square metres. An estimate is fine.",
+    "unitCount": "Number of residential units",
+    "unitCountHint": "For an apartment or a house this is usually 1.",
+    "constructionYear": "Year of construction",
+    "condition": "Condition",
+    "conditionPlaceholder": "Please choose",
+    "description": "Description",
+    "descriptionHint": "For example particularities, recent renovations or the surroundings.",
+    "isRented": "Is the property currently rented out?",
+    "yes": "Yes, it is rented",
+    "no": "No, it is not rented",
+    "tenantCount": "Number of tenants",
+    "monthlyRent": "Total monthly rent",
+    "monthlyRentHint": "Net rent per month, all tenants combined.",
+    "agreementInformation": "Rental agreement information",
+    "agreementHint": "For example term, start date, notice period or special arrangements.",
+    "ownerType": "Ownership situation",
+    "firstName": "First name",
+    "lastName": "Last name",
+    "email": "Email address",
+    "phone": "Phone number",
+    "phoneHint": "Including country code, for example +49 30 1234567.",
+    "preferredContactMethod": "Preferred way of contact",
+    "message": "Your message",
+    "messageHint": "Is there anything we should know up front? For example a preferred timeline or details about the property.",
+    "optional": "optional",
+    "charsLeft": "{count} characters left",
+    "type": "Property type",
+    "files": "Attachments",
+    "privacyAccepted": "Privacy policy"
+  },
+  "options": {
+    "propertyType": {
+      "apartment": {
+        "label": "Apartment",
+        "description": "Unit in an apartment building"
+      },
+      "house": {
+        "label": "House",
+        "description": "Single-family or detached house"
+      },
+      "multi_family": {
+        "label": "Multi-family building",
+        "description": "Building with several residential units"
+      },
+      "other": {
+        "label": "Other",
+        "description": "Another type of rented residential property"
+      }
+    },
+    "condition": {
+      "excellent": "Excellent",
+      "good": "Good",
+      "fair": "Fair",
+      "needs_renovation": "Needs renovation"
+    },
+    "ownerType": {
+      "individual": {
+        "label": "Single owner",
+        "description": "I am the sole owner"
+      },
+      "multiple_owners": {
+        "label": "Multiple owners",
+        "description": "For example a couple or an inheritance"
+      },
+      "company": {
+        "label": "Company",
+        "description": "The property is held by a business"
+      },
+      "representative": {
+        "label": "Authorized representative",
+        "description": "I act on behalf of the owner"
+      }
+    },
+    "contactMethod": {
+      "email": "Email",
+      "phone": "Phone",
+      "either": "No preference"
+    }
+  },
+  "upload": {
+    "imagesTitle": "Photos of the property",
+    "imagesHint": "Up to {max} photos, JPG, PNG or WebP, each up to {size} MB.",
+    "documentsTitle": "Documents",
+    "documentsHint": "For example rental agreements or an energy certificate. Up to {max} PDF files, each up to {size} MB.",
+    "drop": "Drag files here",
+    "or": "or",
+    "choose": "Choose files",
+    "uploading": "Uploading… {progress}%",
+    "done": "Uploaded",
+    "remove": "Remove {name}",
+    "retry": "Try again",
+    "count": "{count} of {max}",
+    "errors": {
+      "type": "{name}: this file type is not supported.",
+      "size": "{name}: the file is larger than {size} MB.",
+      "count": "{name}: you have reached the maximum number of files.",
+      "empty": "{name}: the file is empty.",
+      "network": "No connection. Check your internet and try again.",
+      "rate": "Too many uploads in a short time. Please try again shortly.",
+      "rejected": "This file was rejected. Check its type and size.",
+      "server": "The upload failed. Try again or continue without this file.",
+      "unavailable": "Uploading is not possible right now. You can continue without this file."
+    },
+    "summary": "{count, plural, =0 {No files uploaded} one {1 file uploaded} other {# files uploaded}}",
+    "optionalNote": "Attachments are optional. You can continue without photos or documents; we can always ask for them later.",
+    "unavailableNote": "Uploading files is not available right now. That is fine: you can send your request without attachments and we will ask for them later.",
+    "statusUploading": "Uploading files…",
+    "statusFailed": "One or more files were not uploaded."
+  },
+  "review": {
+    "edit": "Edit",
+    "editSection": "Edit {section}",
+    "notProvided": "Not provided",
+    "yes": "Yes",
+    "no": "No",
+    "sections": {
+      "property": "Property",
+      "location": "Location",
+      "details": "Details",
+      "rental": "Rental",
+      "ownership": "Ownership",
+      "contact": "Contact",
+      "additional": "Additional"
+    },
+    "labels": {
+      "tenantCount": "Number of tenants",
+      "monthlyRent": "Monthly rent",
+      "files": "Attachments"
+    },
+    "filesCount": "{images, plural, =0 {No photos} one {1 photo} other {# photos}} and {documents, plural, =0 {no documents} one {1 document} other {# documents}}",
+    "privacyLabel": "I have read the <link>privacy policy</link> and agree that Huurbaken processes my data in order to handle my request.",
+    "marketingLabel": "I would like to occasionally receive information from Huurbaken (optional). You can unsubscribe at any time.",
+    "nextTitle": "What happens after you submit?",
+    "next": {
+      "one": "You immediately get a reference number and a confirmation by email.",
+      "two": "We review your request personally and then get in touch.",
+      "three": "Submitting does not oblige you to anything: you decide once everything is clear."
+    }
+  },
+  "submit": {
+    "errorTitle": "Your request has not been sent yet",
+    "network": "We could not reach the server. Check your internet connection and try again. Your details have been kept and no duplicate request will be created.",
+    "server": "A technical error occurred on our side. Please try again. Your details have been kept and no duplicate request will be created.",
+    "rateLimit": "You have made too many requests in a short time. Please wait a few minutes and try again. Your details have been kept.",
+    "validation": "Some details were not accepted. Please check the highlighted fields.",
+    "invalid": "Please check your details: some fields are not filled in correctly yet.",
+    "retry": "Try again"
+  },
+  "success": {
+    "eyebrow": "Request received",
+    "title": "Thank you for your request",
+    "lead": "We have received your details. Please keep the reference number below for any correspondence.",
+    "reference": "Your reference number",
+    "nextTitle": "What happens next?",
+    "steps": {
+      "review": {
+        "title": "We review your request",
+        "text": "A team member looks through the details and attachments you provided."
+      },
+      "contact": {
+        "title": "We get in touch",
+        "text": "Through your preferred channel we ask follow-up questions where needed and explain the next steps."
+      },
+      "decision": {
+        "title": "The decision is yours",
+        "text": "Your request does not oblige you to anything. Only once everything is clear do we discuss whether and on what terms working together makes sense."
+      }
+    },
+    "home": "Back to the homepage",
+    "copy": "Copy",
+    "copied": "Copied"
+  },
+  "errors": {
+    "required": "This field is required.",
+    "tooLong": "This input is too long.",
+    "tooLarge": "This value is too large.",
+    "postalCode": "Enter a five-digit postal code.",
+    "number": "Enter a valid number.",
+    "positive": "Enter a value greater than zero.",
+    "integer": "Enter a whole number.",
+    "year": "Enter a valid year.",
+    "email": "Enter a valid email address.",
+    "phone": "Enter a valid phone number.",
+    "privacyRequired": "You must agree to the privacy policy.",
+    "messageTooShort": "Your message is too short.",
+    "generic": "This input is not valid.",
+    "invalidFile": "An attachment was not accepted. The attachments were removed: add them again or continue without.",
+    "invalid": "This input is not valid."
+  },
+  "loading": "Loading the form…",
+  "summary": {
+    "title": "{count, plural, one {1 field needs your attention} other {# fields need your attention}}"
+  }
+}

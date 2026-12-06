@@ -1,0 +1,65 @@
+{
+  "header": {
+    "title": "About Huurbaken",
+    "intro": "We buy rented residential property in Germany directly from owners. Below you can read how we work and which principles we follow."
+  },
+  "approach": {
+    "title": "A buyer, not a platform",
+    "p1": "Huurbaken is not a marketplace and does not publish property listings. We are a party that wants to buy rented property. That means you speak directly with whoever is considering your property.",
+    "p2": "This is how we intend to behave: carefully, predictably and with respect for your property and for the tenants who live in it."
+  },
+  "principles": {
+    "title": "Our principles",
+    "items": {
+      "direct": {
+        "title": "Direct",
+        "text": "We work without intermediaries. You always know who you are speaking with, and on whose behalf."
+      },
+      "transparent": {
+        "title": "Transparent",
+        "text": "We explain what we do and why. We would rather name uncertainties than talk them away."
+      },
+      "personal": {
+        "title": "Personal",
+        "text": "Every property and every owner has their own situation. We listen first."
+      },
+      "careful": {
+        "title": "Careful",
+        "text": "We only ask for the information we need and handle it confidentially."
+      },
+      "respectful": {
+        "title": "Respectful of tenants",
+        "text": "Existing tenancies are a starting point, not an obstacle."
+      },
+      "noPressure": {
+        "title": "No pressure",
+        "text": "You decide whether and when to continue. A conversation commits you to nothing."
+      }
+    }
+  },
+  "scope": {
+    "title": "What we do and do not do",
+    "do": {
+      "title": "We do",
+      "items": [
+        "Review rented properties in Germany and discuss them with you personally",
+        "Treat your information confidentially",
+        "Be clear about next steps"
+      ]
+    },
+    "dont": {
+      "title": "We do not",
+      "items": [
+        "Offer properties for sale to third parties",
+        "Promise prices or timelines before a review",
+        "Give legal or tax advice"
+      ]
+    },
+    "note": "For legal and tax questions we recommend consulting a notary or independent adviser."
+  },
+  "cta": {
+    "title": "Curious whether your property fits?",
+    "text": "Share the details of your property. It is non-binding.",
+    "button": "Discuss your property"
+  }
+}

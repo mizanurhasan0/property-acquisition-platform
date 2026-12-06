@@ -1,0 +1,23 @@
+{
+  "siteName": "Huurbaken",
+  "home": {
+    "title": "Huurbaken | Directe aankoop van verhuurde woningen in Duitsland",
+    "description": "Huurbaken koopt verhuurde woningen in Duitsland rechtstreeks van eigenaren. Persoonlijk contact, heldere communicatie en een vrijblijvende kennismaking."
+  },
+  "about": {
+    "title": "Over ons",
+    "description": "Hoe Huurbaken werkt en waar wij voor staan: directe aankoop, transparante communicatie en persoonlijke begeleiding."
+  },
+  "howItWorks": {
+    "title": "Hoe het werkt",
+    "description": "In vier stappen van uw woninggegevens naar een persoonlijk gesprek. Vrijblijvend, helder en zonder tussenpersonen."
+  },
+  "privacy": {
+    "title": "Privacybeleid",
+    "description": "Welke persoonsgegevens Huurbaken verwerkt, waarom, hoe lang en welke rechten u heeft onder de AVG."
+  },
+  "legal": {
+    "title": "Juridische informatie",
+    "description": "Aanbieder- en bedrijfsgegevens van Huurbaken."
+  }
+}

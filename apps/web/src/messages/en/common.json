@@ -1,0 +1,56 @@
+{
+  "brand": {
+    "tagline": "Direct acquisition of rented residential property in Germany"
+  },
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "howItWorks": "How it works",
+    "sellProperty": "Sell your property",
+    "contact": "Contact",
+    "primary": "Main navigation",
+    "footer": "Footer navigation",
+    "legal": "Legal pages"
+  },
+  "cta": {
+    "discuss": "Discuss your property",
+    "howItWorks": "See how it works"
+  },
+  "a11y": {
+    "skipToContent": "Skip to main content",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "mobileMenu": "Mobile menu",
+    "logoHome": "Huurbaken, go to homepage"
+  },
+  "language": {
+    "label": "Language",
+    "nl": "Nederlands",
+    "en": "English",
+    "switchTo": "Change language to {language}"
+  },
+  "footer": {
+    "about": "Huurbaken buys rented residential property directly from owners. No intermediaries, clear terms and personal contact.",
+    "explore": "Explore",
+    "legalTitle": "Legal",
+    "privacy": "Privacy policy",
+    "legal": "Legal notice",
+    "rights": "© {year} Huurbaken",
+    "note": "Huurbaken is not a marketplace and does not publish property listings."
+  },
+  "errors": {
+    "notFound": {
+      "code": "404",
+      "title": "This page does not exist.",
+      "text": "The page you are looking for has moved or no longer exists. Go back to the homepage or get in touch with us.",
+      "home": "Back to the homepage",
+      "contact": "Get in touch"
+    },
+    "error": {
+      "title": "Something went wrong.",
+      "text": "An unexpected error occurred. Please try again or go back to the homepage.",
+      "retry": "Try again",
+      "home": "Back to the homepage"
+    }
+  }
+}

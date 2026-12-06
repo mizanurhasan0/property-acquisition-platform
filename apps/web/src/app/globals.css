@@ -1,0 +1,414 @@
+@import "tailwindcss";
+
+/* Huurbaken design tokens */
+@theme {
+  /* Terracotta theme (v2). */
+  --color-cream: #f7ece0;
+  --color-sand: #efdcc6;
+  --color-ink: #3a2418;
+  --color-ink-deep: #2a1a11;
+  --color-brand: #b8512f;
+  --color-brand-dark: #9d4125;
+  --color-brand-soft: #f3d5b8;
+  --color-muted: #85634f;
+  --color-line: #e4cdb8;
+  --color-danger: #a33a2c;
+  --color-success: #4d6b4a;
+  --color-muted-700: #6e4f3d;
+
+  --font-serif: var(--font-cormorant), Georgia, serif;
+  --font-sans: var(--font-jost), system-ui, sans-serif;
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 24px;
+  --ease-out-expo: cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 6rem;
+}
+body {
+  background: var(--color-cream);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+@layer base {
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-serif);
+    font-weight: 500;
+    letter-spacing: -0.01em;
+    line-height: 1.05;
+  }
+}
+.font-heading {
+  font-family: var(--font-serif);
+  font-weight: 500;
+  letter-spacing: -0.01em;
+}
+::selection {
+  background: var(--color-brand);
+  color: #fff;
+}
+
+@layer base {
+  :focus-visible {
+    outline: 2px solid var(--color-brand);
+    outline-offset: 3px;
+  }
+  [data-dark] :focus-visible {
+    outline-color: var(--color-brand-soft);
+  }
+}
+
+/* ---------- Scroll reveal (content is visible unless JS has marked the page with `.js`) ---------- */
+.js [data-reveal] {
+  opacity: 0;
+  transform: translateY(28px);
+  transition:
+    opacity 0.9s var(--ease-out-expo) var(--rv-delay, 0s),
+    transform 0.9s var(--ease-out-expo) var(--rv-delay, 0s);
+}
+.js [data-reveal].in {
+  opacity: 1;
+  transform: none;
+}
+
+/* ---------- Hero: curtain image + masked headline ---------- */
+.mask {
+  display: block;
+  overflow: hidden;
+  padding-bottom: 0.14em;
+  margin-bottom: -0.14em;
+}
+.mask > span {
+  display: inline-block;
+  animation: rise 1.1s var(--ease-out-expo) both;
+  animation-delay: var(--d, 0s);
+}
+@keyframes rise {
+  from {
+    transform: translateY(115%);
+  }
+}
+
+.hero-curtain {
+  animation: curtain-up 1.3s cubic-bezier(0.7, 0, 0.2, 1) 0.1s both;
+}
+@keyframes curtain-up {
+  from {
+    clip-path: inset(100% 0 0 0);
+  }
+  to {
+    clip-path: inset(0);
+  }
+}
+@keyframes curtain-side {
+  from {
+    clip-path: inset(0 0 0 100%);
+  }
+  to {
+    clip-path: inset(0);
+  }
+}
+@media (min-width: 1024px) {
+  .hero-curtain {
+    animation-name: curtain-side;
+  }
+}
+
+.hero-fade {
+  animation: fade-up 0.9s var(--ease-out-expo) both;
+  animation-delay: var(--d, 0.4s);
+}
+
+/* ---------- Marquee ---------- */
+.marquee-track {
+  display: flex;
+  width: max-content;
+  animation: marquee 36s linear infinite;
+}
+.marquee:hover .marquee-track {
+  animation-play-state: paused;
+}
+@keyframes marquee {
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+/* ---------- Expanding arch panels ---------- */
+.panels {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+.panel {
+  position: relative;
+  display: block;
+  overflow: hidden;
+  isolation: isolate;
+  border-radius: 1.5rem;
+  min-height: 17rem;
+  color: #fff;
+}
+.panel::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: linear-gradient(180deg, rgba(42, 26, 17, 0) 35%, rgba(42, 26, 17, 0.88));
+}
+.panel-body {
+  position: absolute;
+  z-index: 2;
+  left: 1.5rem;
+  right: 1.5rem;
+  bottom: 1.5rem;
+}
+.panel-desc {
+  margin-top: 0.5rem;
+  font-size: 0.95rem;
+  line-height: 1.5;
+  color: #fff;
+}
+.panel-arrow {
+  transition: transform 0.5s var(--ease-out-expo);
+}
+@media (min-width: 1024px) {
+  .panels {
+    flex-direction: row;
+    height: 38rem;
+    gap: 0.75rem;
+  }
+  .panel {
+    flex: 1 1 0;
+    min-width: 0;
+    border-radius: 16rem 16rem 1rem 1rem;
+    transition: flex-grow 0.9s var(--ease-out-expo);
+  }
+  .panel-body {
+    left: 1.25rem;
+    right: 1.25rem;
+    bottom: 1.75rem;
+  }
+  .panel:focus-visible {
+    flex-grow: 2.4;
+    outline-offset: -4px;
+    outline-color: #fff;
+  }
+  .panel:focus-visible .panel-desc,
+  .panel:focus-visible .panel-arrow {
+    max-height: 8rem;
+    opacity: 1;
+  }
+}
+@media (min-width: 1024px) and (hover: hover) {
+  .panel:hover {
+    flex-grow: 2.4;
+  }
+  .panel .panel-desc {
+    max-height: 0;
+    opacity: 0;
+    overflow: hidden;
+    transition:
+      max-height 0.7s var(--ease-out-expo),
+      opacity 0.5s ease;
+  }
+  .panel:hover .panel-desc {
+    max-height: 8rem;
+    opacity: 1;
+  }
+  .panel:hover .panel-arrow {
+    transform: translateX(4px);
+  }
+}
+
+/* ---------- Scroll-drawn timeline ---------- */
+.tl {
+  position: relative;
+  padding-left: 4.5rem;
+}
+.tl-svg {
+  position: absolute;
+  left: 0.25rem;
+  top: 0;
+  width: 2rem;
+  height: 100%;
+  overflow: visible;
+}
+.tl-dot {
+  position: absolute;
+  left: -3.6875rem;
+  top: 0.9rem;
+  width: 0.875rem;
+  height: 0.875rem;
+  border-radius: 999px;
+  background: var(--color-brand);
+  border: 2px solid var(--color-brand);
+  transition:
+    background 0.5s,
+    transform 0.5s var(--ease-out-expo);
+}
+.tl-line {
+  stroke-dasharray: 1;
+  stroke-dashoffset: 0;
+}
+@media (min-width: 768px) and (prefers-reduced-motion: no-preference) {
+  .js .tl-line {
+    stroke-dashoffset: calc(1 - var(--p, 0));
+  }
+  .js .tl-dot {
+    background: var(--color-cream);
+  }
+  /* Inactive steps are dimmed through colour (not opacity) so every state keeps WCAG AA contrast. */
+  .js .tl-num {
+    color: color-mix(in srgb, var(--color-brand) 86%, var(--color-cream));
+    transition: color 0.6s ease;
+  }
+  .js .tl-item:not([data-on="true"]) .tl-title,
+  .js .tl-item:not([data-on="true"]) .tl-text {
+    color: var(--color-muted-700);
+  }
+  .js .tl-title,
+  .js .tl-text {
+    transition: color 0.6s ease;
+  }
+  .js .tl-item[data-on="true"] .tl-num {
+    color: var(--color-brand);
+  }
+  .js .tl-item[data-on="true"] .tl-dot {
+    background: var(--color-brand);
+    transform: scale(1.25);
+  }
+}
+
+/* ---------- FAQ accordion ---------- */
+.faq-panel {
+  display: grid;
+  grid-template-rows: 1fr;
+}
+.faq-panel > div {
+  overflow: hidden;
+  min-height: 0;
+}
+.js .faq-panel {
+  grid-template-rows: 0fr;
+  transition: grid-template-rows 0.6s var(--ease-out-expo);
+}
+.js .faq-panel > div {
+  visibility: hidden;
+  transition: visibility 0s linear 0.6s;
+}
+.js .faq-item[data-open="true"] .faq-panel {
+  grid-template-rows: 1fr;
+}
+.js .faq-item[data-open="true"] .faq-panel > div {
+  visibility: visible;
+  transition-delay: 0s;
+}
+.faq-plus {
+  transition: transform 0.5s var(--ease-out-expo);
+}
+.faq-item[data-open="true"] .faq-plus {
+  transform: rotate(135deg);
+}
+
+/* ---------- Quick start card ---------- */
+.qs-step {
+  animation: slide-in 0.55s var(--ease-out-expo) both;
+}
+@keyframes slide-in {
+  from {
+    opacity: 0;
+    transform: translateX(24px);
+  }
+}
+.qs-check-bg {
+  animation: pop 0.6s var(--ease-out-expo) both;
+}
+@keyframes pop {
+  from {
+    transform: scale(0);
+  }
+}
+.qs-check {
+  stroke-dasharray: 30;
+  stroke-dashoffset: 30;
+  animation: draw 0.6s ease-out 0.35s forwards;
+}
+@keyframes draw {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+/* ---------- Bento ---------- */
+.bento-tile {
+  transition:
+    transform 0.5s var(--ease-out-expo),
+    background-color 0.4s;
+}
+@media (hover: hover) {
+  .bento-tile:hover {
+    transform: translateY(-6px) rotate(-0.6deg);
+  }
+}
+.spin {
+  animation: spin 18s linear infinite;
+}
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+.animate-fade-up {
+  animation: fade-up 0.6s ease-out both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-delay: 0s !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    transition-delay: 0s !important;
+    scroll-behavior: auto !important;
+  }
+  .js [data-reveal] {
+    opacity: 1;
+    transform: none;
+  }
+  .marquee-track {
+    animation: none;
+    width: auto;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  .marquee-dup {
+    display: none;
+  }
+  .spin {
+    animation: none;
+  }
+}

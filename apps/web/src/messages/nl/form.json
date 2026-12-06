@@ -1,0 +1,275 @@
+{
+  "meta": {
+    "title": "Verkoop uw verhuurde woning",
+    "description": "Vertel ons in enkele minuten over uw verhuurde woning. Wij beoordelen uw aanvraag zorgvuldig en nemen persoonlijk contact met u op."
+  },
+  "intro": {
+    "eyebrow": "Aanvraag indienen",
+    "title": "Vertel ons over uw verhuurde woning",
+    "lead": "In acht korte stappen vertelt u ons welke woning het betreft. Wij beoordelen uw gegevens persoonlijk en nemen daarna contact met u op.",
+    "points": {
+      "free": "Kosteloos en vrijblijvend",
+      "time": "Enkele minuten",
+      "personal": "Persoonlijke beoordeling"
+    }
+  },
+  "progress": {
+    "label": "Voortgang van uw aanvraag",
+    "stepOf": "Stap {current} van {total}",
+    "stepsLabel": "Stappen"
+  },
+  "steps": {
+    "type": {
+      "short": "Type",
+      "title": "Om wat voor woning gaat het?",
+      "description": "Kies het type dat het best past. Twijfelt u? Kies dan 'Anders'."
+    },
+    "location": {
+      "short": "Locatie",
+      "title": "Waar bevindt de woning zich?",
+      "description": "Het adres van het object dat u wilt verkopen."
+    },
+    "details": {
+      "short": "Kenmerken",
+      "title": "Kenmerken van de woning",
+      "description": "Een globale indicatie volstaat. Exacte gegevens bespreken wij later samen."
+    },
+    "rental": {
+      "short": "Verhuur",
+      "title": "Verhuursituatie",
+      "description": "Wij kopen uitsluitend woningen die verhuurd zijn."
+    },
+    "ownership": {
+      "short": "Eigendom",
+      "title": "In welke hoedanigheid bent u eigenaar?",
+      "description": "Dit helpt ons om het vervolg goed voor te bereiden."
+    },
+    "contact": {
+      "short": "Contact",
+      "title": "Hoe kunnen wij u bereiken?",
+      "description": "Uw gegevens worden vertrouwelijk behandeld.",
+      "privacyNote": "Uw gegevens gebruiken wij uitsluitend om uw aanvraag te behandelen. Wij delen ze niet met derden voor reclamedoeleinden."
+    },
+    "additional": {
+      "short": "Aanvullend",
+      "title": "Aanvullende informatie",
+      "description": "Alles op deze pagina is optioneel. Foto's en documenten helpen ons wel om sneller een goed beeld te vormen."
+    },
+    "review": {
+      "short": "Controle",
+      "title": "Controleer en verzend uw aanvraag",
+      "description": "Kijk uw gegevens nog eenmaal na. Via 'Wijzigen' past u een onderdeel eenvoudig aan."
+    }
+  },
+  "nav": {
+    "previous": "Vorige",
+    "next": "Volgende",
+    "backToReview": "Terug naar overzicht",
+    "submit": "Aanvraag verzenden",
+    "submitting": "Bezig met verzenden…",
+    "uploadsPending": "Wacht even tot alle bestanden zijn geüpload, of verwijder ze.",
+    "uploadsFailed": "Niet alle bestanden zijn geüpload. Probeer het opnieuw, verwijder ze, of kies nogmaals \"Volgende\" om zonder deze bestanden verder te gaan."
+  },
+  "fields": {
+    "street": "Straat",
+    "houseNumber": "Huisnummer",
+    "postalCode": "Postcode",
+    "postalCodeHint": "Vijf cijfers, bijvoorbeeld 10115.",
+    "city": "Plaats",
+    "country": "Land",
+    "livingArea": "Woonoppervlakte",
+    "livingAreaHint": "Totaal in vierkante meter. Een schatting is prima.",
+    "unitCount": "Aantal wooneenheden",
+    "unitCountHint": "Bij een appartement of woonhuis meestal 1.",
+    "constructionYear": "Bouwjaar",
+    "condition": "Staat van onderhoud",
+    "conditionPlaceholder": "Maak een keuze",
+    "description": "Beschrijving",
+    "descriptionHint": "Bijvoorbeeld bijzonderheden, recente renovaties of de ligging.",
+    "isRented": "Is de woning momenteel verhuurd?",
+    "yes": "Ja, verhuurd",
+    "no": "Nee, niet verhuurd",
+    "tenantCount": "Aantal huurders",
+    "monthlyRent": "Totale maandelijkse huur",
+    "monthlyRentHint": "Kale huur per maand, alle huurders samen.",
+    "agreementInformation": "Informatie over de huurovereenkomst",
+    "agreementHint": "Bijvoorbeeld looptijd, ingangsdatum, opzegtermijn of bijzondere afspraken.",
+    "ownerType": "Eigendomssituatie",
+    "firstName": "Voornaam",
+    "lastName": "Achternaam",
+    "email": "E-mailadres",
+    "phone": "Telefoonnummer",
+    "phoneHint": "Met landnummer, bijvoorbeeld +49 30 1234567.",
+    "preferredContactMethod": "Voorkeur voor contact",
+    "message": "Uw bericht",
+    "messageHint": "Is er iets wat wij vooraf moeten weten? Bijvoorbeeld een gewenste termijn of bijzonderheden aan de woning.",
+    "optional": "optioneel",
+    "charsLeft": "Nog {count} tekens beschikbaar",
+    "type": "Type woning",
+    "files": "Bijlagen",
+    "privacyAccepted": "Privacyverklaring"
+  },
+  "options": {
+    "propertyType": {
+      "apartment": {
+        "label": "Appartement",
+        "description": "Woning in een appartementengebouw"
+      },
+      "house": {
+        "label": "Woonhuis",
+        "description": "Eengezinswoning of vrijstaand huis"
+      },
+      "multi_family": {
+        "label": "Meergezinswoning",
+        "description": "Gebouw met meerdere wooneenheden"
+      },
+      "other": {
+        "label": "Anders",
+        "description": "Een ander type verhuurd woonobject"
+      }
+    },
+    "condition": {
+      "excellent": "Uitstekend",
+      "good": "Goed",
+      "fair": "Redelijk",
+      "needs_renovation": "Renovatie nodig"
+    },
+    "ownerType": {
+      "individual": {
+        "label": "Eén eigenaar",
+        "description": "Ik ben de enige eigenaar"
+      },
+      "multiple_owners": {
+        "label": "Meerdere eigenaren",
+        "description": "Bijvoorbeeld een erfgemeenschap of echtpaar"
+      },
+      "company": {
+        "label": "Bedrijf",
+        "description": "De woning staat op naam van een onderneming"
+      },
+      "representative": {
+        "label": "Gemachtigde",
+        "description": "Ik handel namens de eigenaar"
+      }
+    },
+    "contactMethod": {
+      "email": "E-mail",
+      "phone": "Telefoon",
+      "either": "Geen voorkeur"
+    }
+  },
+  "upload": {
+    "imagesTitle": "Foto's van de woning",
+    "imagesHint": "Maximaal {max} foto's, JPG, PNG of WebP, elk tot {size} MB.",
+    "documentsTitle": "Documenten",
+    "documentsHint": "Bijvoorbeeld huurovereenkomsten of een energielabel. Maximaal {max} PDF-bestanden, elk tot {size} MB.",
+    "drop": "Sleep bestanden hierheen",
+    "or": "of",
+    "choose": "Bestanden kiezen",
+    "uploading": "Uploaden… {progress}%",
+    "done": "Geüpload",
+    "remove": "{name} verwijderen",
+    "retry": "Opnieuw proberen",
+    "count": "{count} van {max}",
+    "errors": {
+      "type": "{name}: dit bestandstype wordt niet ondersteund.",
+      "size": "{name}: het bestand is groter dan {size} MB.",
+      "count": "{name}: u heeft het maximale aantal bestanden bereikt.",
+      "empty": "{name}: het bestand is leeg.",
+      "network": "Geen verbinding. Controleer uw internet en probeer het opnieuw.",
+      "rate": "Te veel uploads in korte tijd. Probeer het zo meteen opnieuw.",
+      "rejected": "Dit bestand is geweigerd. Controleer type en grootte.",
+      "server": "Uploaden is mislukt. Probeer het opnieuw of ga zonder dit bestand verder.",
+      "unavailable": "Uploaden is op dit moment niet mogelijk. U kunt zonder dit bestand verder gaan."
+    },
+    "summary": "{count, plural, =0 {Geen bestanden geüpload} one {1 bestand geüpload} other {# bestanden geüpload}}",
+    "optionalNote": "Bijlagen zijn optioneel. U kunt ook zonder foto's of documenten verder; die kunnen wij later altijd nog opvragen.",
+    "unavailableNote": "Het uploaden van bestanden is op dit moment niet beschikbaar. Dat is geen probleem: u kunt uw aanvraag gewoon zonder bijlagen verzenden en wij vragen ze later bij u op.",
+    "statusUploading": "Bestanden worden geüpload…",
+    "statusFailed": "Een of meer bestanden zijn niet geüpload."
+  },
+  "review": {
+    "edit": "Wijzigen",
+    "editSection": "{section} wijzigen",
+    "notProvided": "Niet opgegeven",
+    "yes": "Ja",
+    "no": "Nee",
+    "sections": {
+      "property": "Woning",
+      "location": "Locatie",
+      "details": "Kenmerken",
+      "rental": "Verhuur",
+      "ownership": "Eigendom",
+      "contact": "Contact",
+      "additional": "Aanvullend"
+    },
+    "labels": {
+      "tenantCount": "Aantal huurders",
+      "monthlyRent": "Maandhuur",
+      "files": "Bijlagen"
+    },
+    "filesCount": "{images, plural, =0 {Geen foto's} one {1 foto} other {# foto's}} en {documents, plural, =0 {geen documenten} one {1 document} other {# documenten}}",
+    "privacyLabel": "Ik heb de <link>privacyverklaring</link> gelezen en ga ermee akkoord dat Huurbaken mijn gegevens verwerkt om mijn aanvraag te behandelen.",
+    "marketingLabel": "Ik wil af en toe informatie van Huurbaken ontvangen (optioneel). U kunt zich op elk moment afmelden.",
+    "nextTitle": "Wat gebeurt er na het verzenden?",
+    "next": {
+      "one": "U ziet direct een referentienummer en ontvangt een bevestiging per e-mail.",
+      "two": "Wij beoordelen uw aanvraag persoonlijk en nemen daarna contact met u op.",
+      "three": "Verzenden verplicht u tot niets: u beslist pas als alles duidelijk is."
+    }
+  },
+  "submit": {
+    "errorTitle": "Uw aanvraag is nog niet verzonden",
+    "network": "Wij konden de server niet bereiken. Controleer uw internetverbinding en probeer het opnieuw. Uw gegevens zijn bewaard en er wordt geen dubbele aanvraag aangemaakt.",
+    "server": "Er is een technische fout opgetreden aan onze kant. Probeer het opnieuw. Uw gegevens zijn bewaard en er wordt geen dubbele aanvraag aangemaakt.",
+    "rateLimit": "U hebt in korte tijd te veel verzoeken gedaan. Wacht een paar minuten en probeer het daarna opnieuw. Uw gegevens zijn bewaard.",
+    "validation": "Enkele gegevens zijn niet geaccepteerd. Controleer de gemarkeerde velden.",
+    "invalid": "Controleer uw gegevens: sommige velden zijn nog niet correct ingevuld.",
+    "retry": "Opnieuw proberen"
+  },
+  "success": {
+    "eyebrow": "Aanvraag ontvangen",
+    "title": "Hartelijk dank voor uw aanvraag",
+    "lead": "Wij hebben uw gegevens ontvangen. Bewaar onderstaand referentienummer voor correspondentie.",
+    "reference": "Uw referentienummer",
+    "nextTitle": "Wat gebeurt er nu?",
+    "steps": {
+      "review": {
+        "title": "Wij beoordelen uw aanvraag",
+        "text": "Een medewerker bekijkt de gegevens en bijlagen die u heeft aangeleverd."
+      },
+      "contact": {
+        "title": "Wij nemen contact met u op",
+        "text": "Via uw voorkeurskanaal stellen wij zo nodig aanvullende vragen en lichten wij de vervolgstappen toe."
+      },
+      "decision": {
+        "title": "U beslist zelf",
+        "text": "Uw aanvraag verplicht u tot niets. Pas als alles duidelijk is, bespreken wij of en onder welke voorwaarden samenwerking passend is."
+      }
+    },
+    "home": "Terug naar de homepage",
+    "copy": "Kopiëren",
+    "copied": "Gekopieerd"
+  },
+  "errors": {
+    "required": "Dit veld is verplicht.",
+    "tooLong": "Deze invoer is te lang.",
+    "tooLarge": "Deze waarde is te groot.",
+    "postalCode": "Voer een postcode van vijf cijfers in.",
+    "number": "Voer een geldig getal in.",
+    "positive": "Voer een waarde groter dan nul in.",
+    "integer": "Voer een geheel getal in.",
+    "year": "Voer een geldig jaartal in.",
+    "email": "Voer een geldig e-mailadres in.",
+    "phone": "Voer een geldig telefoonnummer in.",
+    "privacyRequired": "U moet akkoord gaan met de privacyverklaring.",
+    "messageTooShort": "Uw bericht is te kort.",
+    "generic": "Deze invoer is niet geldig.",
+    "invalidFile": "Een bijlage is niet geaccepteerd. De bijlagen zijn verwijderd: voeg ze opnieuw toe of ga zonder bijlagen verder.",
+    "invalid": "Deze invoer is niet geldig."
+  },
+  "loading": "Formulier wordt geladen…",
+  "summary": {
+    "title": "{count, plural, one {Er is 1 veld dat uw aandacht vraagt} other {Er zijn # velden die uw aandacht vragen}}"
+  }
+}

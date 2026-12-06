@@ -1,0 +1,127 @@
+{
+  "demoBanner": {
+    "title": "Demonstratiewebsite",
+    "text": "Huurbaken is een fictief bedrijf en deze website is een demonstratie. De gegevens op deze pagina zijn plaatshouders en geen echte bedrijfsgegevens."
+  },
+  "updated": "Laatst bijgewerkt: {date}",
+  "toc": "Op deze pagina",
+  "legalNotice": {
+    "title": "Juridische informatie",
+    "intro": "Informatie over de aanbieder van deze website, naar het voorbeeld van de Duitse wetgeving (o.a. § 5 DDG). Alle waarden zijn demogegevens.",
+    "providerTitle": "Aanbieder",
+    "fields": {
+      "entity": "Naam van de rechtspersoon",
+      "address": "Vestigingsadres",
+      "representative": "Vertegenwoordigingsbevoegde(n)",
+      "register": "Handelsregister en registernummer",
+      "vat": "BTW-identificatienummer",
+      "email": "E-mailadres",
+      "phone": "Telefoonnummer",
+      "responsible": "Verantwoordelijk voor de inhoud"
+    },
+    "sections": {
+      "liability": {
+        "title": "Aansprakelijkheid voor inhoud",
+        "body": [
+          "De inhoud van deze website is met zorg samengesteld. Wij kunnen echter geen garantie geven voor de juistheid, volledigheid en actualiteit ervan.",
+          "De informatie op deze website is algemeen van aard en vormt geen juridisch, fiscaal of financieel advies en geen bindend aanbod."
+        ]
+      },
+      "links": {
+        "title": "Externe links",
+        "body": [
+          "Waar deze website naar externe websites verwijst, zijn wij niet verantwoordelijk voor de inhoud daarvan."
+        ]
+      },
+      "copyright": {
+        "title": "Auteursrecht en beeldmateriaal",
+        "body": [
+          "De teksten en het beeldmateriaal op deze website zijn beschermd. Hergebruik is alleen toegestaan met voorafgaande toestemming, tenzij een wettelijke uitzondering geldt.",
+          "Gevelfoto's: Pexels-licentie; fotografen Pixabay, Image Hunter, Ulkar Batista en Henry Acevedo."
+        ]
+      },
+      "dispute": {
+        "title": "Geschillenbeslechting",
+        "body": [
+          "Wij zijn niet bereid en niet verplicht deel te nemen aan geschillenbeslechtingsprocedures voor een consumentenarbitragecommissie (§ 36 VSBG). Dit is een demoverklaring."
+        ]
+      }
+    }
+  },
+  "privacy": {
+    "title": "Privacybeleid",
+    "intro": "Wij verwerken persoonsgegevens met zorg en conform de Algemene Verordening Gegevensbescherming (AVG/DSGVO). Hieronder leest u welke gegevens wij verwerken, waarom en welke rechten u heeft.",
+    "sections": {
+      "controller": {
+        "title": "1. Verwerkingsverantwoordelijke",
+        "body": [
+          "Verwerkingsverantwoordelijke is {entity}, {address}.",
+          "Contact voor privacyvragen: {email}, of via de contactpagina."
+        ]
+      },
+      "data": {
+        "title": "2. Welke gegevens wij verwerken",
+        "body": [
+          "Wanneer u het woningformulier invult, verwerken wij: uw naam, e-mailadres, telefoonnummer en voorkeur voor contact; gegevens over de woning (adres, type, grootte, bouwjaar, staat, huursituatie en uw eigen toelichting); en, indien u deze uploadt, foto's en documenten (bijvoorbeeld PDF-bestanden).",
+          "Wanneer u het contactformulier gebruikt, verwerken wij uw naam, e-mailadres, eventueel telefoonnummer en de inhoud van uw bericht.",
+          "Bij het bezoeken van de website verwerkt onze hostingprovider technische gegevens zoals IP-adres, tijdstip en opgevraagde pagina in serverlogs. Wij gebruiken geen analyse- of trackingdiensten."
+        ]
+      },
+      "purposes": {
+        "title": "3. Doeleinden en rechtsgrond",
+        "body": [
+          "Wij gebruiken uw gegevens om uw aanmelding te beoordelen, contact met u op te nemen en uw vragen te beantwoorden. Rechtsgrond is het nemen van precontractuele maatregelen op uw verzoek (art. 6 lid 1 sub b AVG) en ons gerechtvaardigd belang bij een correcte afhandeling van aanvragen (art. 6 lid 1 sub f AVG).",
+          "Voor de veiligheid en stabiliteit van de website verwerken wij serverlogs op grond van ons gerechtvaardigd belang."
+        ]
+      },
+      "processors": {
+        "title": "4. Ontvangers en verwerkers",
+        "body": [
+          "Wij maken gebruik van dienstverleners die in onze opdracht gegevens verwerken, op basis van een verwerkersovereenkomst:",
+          "MongoDB Atlas (opslag van aanmeldingen en berichten), Cloudinary (opslag van geüploade foto's en documenten), Resend (verzending van e-mails, zoals de bevestiging en meldingen aan ons team) en een hostingprovider voor de website en de server. Vestigingsplaatsen en regio's van deze partijen kunnen per instelling verschillen.",
+          "Wij verkopen uw gegevens niet en delen ze niet met derden voor reclamedoeleinden."
+        ]
+      },
+      "transfers": {
+        "title": "5. Doorgifte buiten de EER",
+        "body": [
+          "Indien een verwerker gegevens buiten de Europese Economische Ruimte verwerkt, gebeurt dat alleen met passende waarborgen, zoals standaardcontractbepalingen van de Europese Commissie."
+        ]
+      },
+      "retention": {
+        "title": "6. Bewaartermijn",
+        "body": [
+          "Wij bewaren uw gegevens niet langer dan nodig is voor de doeleinden waarvoor zij zijn verzameld. Als demowaarde hanteren wij: aanmeldingen en bijbehorende bestanden maximaal 24 maanden na afronding, contactberichten maximaal 12 maanden, serverlogs maximaal 30 dagen, tenzij een wettelijke bewaarplicht anders bepaalt."
+        ]
+      },
+      "rights": {
+        "title": "7. Uw rechten",
+        "body": [
+          "U heeft het recht op inzage, rectificatie, verwijdering, beperking van de verwerking, overdraagbaarheid van gegevens en bezwaar tegen verwerking op grond van gerechtvaardigd belang. Verleende toestemming kunt u te allen tijde intrekken met werking voor de toekomst.",
+          "Hiervoor kunt u contact met ons opnemen via de contactpagina. U heeft ook het recht een klacht in te dienen bij een toezichthoudende autoriteit voor gegevensbescherming."
+        ]
+      },
+      "security": {
+        "title": "8. Beveiliging",
+        "body": [
+          "Wij nemen passende technische en organisatorische maatregelen, waaronder versleutelde verbindingen (HTTPS) en beperkte toegang tot gegevens."
+        ]
+      },
+      "cookies": {
+        "title": "9. Cookies en lokale opslag",
+        "body": [
+          "Deze website gebruikt voor bezoekers geen cookies en geen tracking-, analyse- of marketingtechnieken. Daarom tonen wij geen cookiebanner.",
+          "Terwijl u het woningformulier invult, bewaart uw browser een concept van uw invoer tijdelijk in de sessieopslag (sessionStorage) van dat tabblad, zodat u niets kwijtraakt bij het herladen. Deze gegevens verlaten uw apparaat niet en verdwijnen wanneer u het tabblad sluit of het formulier verzendt.",
+          "Uitsluitend medewerkers die inloggen in het beheergedeelte krijgen een technisch noodzakelijke sessiecookie (hb_session, HttpOnly). Voor bezoekers wordt deze cookie niet geplaatst."
+        ]
+      },
+      "changes": {
+        "title": "10. Wijzigingen",
+        "body": [
+          "Wij kunnen dit privacybeleid aanpassen wanneer dat nodig is. De actuele versie staat altijd op deze pagina."
+        ]
+      }
+    }
+  },
+  "fictionalSuffix": "fictief demobedrijf"
+}

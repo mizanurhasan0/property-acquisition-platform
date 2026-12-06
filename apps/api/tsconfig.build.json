@@ -1,0 +1,9 @@
+{
+  "extends": "./tsconfig.json",
+  "exclude": [
+    "src/scripts/dev-memory-db.ts",
+    "src/scripts/dev-sandbox.ts",
+    "src/tests/**",
+    "**/*.test.ts"
+  ]
+}

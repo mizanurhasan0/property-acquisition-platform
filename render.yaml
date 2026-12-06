@@ -1,0 +1,75 @@
+# Render Blueprint for Huurbaken (API + web).
+# Secrets use `sync: false`: Render prompts for them on first deploy; they are NEVER stored in this file.
+# Replace the `huurbaken.example` hostnames with your real domains (or the *.onrender.com URLs) before the first deploy.
+# Create the first admin once, from the API service shell:
+#   SEED_ADMIN_NAME="Owner" SEED_ADMIN_EMAIL="you@company.de" SEED_ADMIN_PASSWORD="<min 12 chars>" node apps/api/dist/scripts/seed-admin.js
+services:
+  # ------------------------------------------------------------------ API (Express, Docker) ----
+  - type: web
+    name: huurbaken-api
+    runtime: docker
+    plan: starter # preDeployCommand needs a paid plan; on free, run `node apps/api/dist/scripts/sync-indexes.js` once by hand
+    dockerfilePath: ./apps/api/Dockerfile
+    dockerContext: .
+    healthCheckPath: /ready
+    preDeployCommand: node apps/api/dist/scripts/sync-indexes.js
+    autoDeploy: true
+    # Single instance: rate-limit counters are in memory (see docs/api-documentation.md before scaling out).
+    numInstances: 1
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: PORT
+        value: "4000"
+      - key: TRUST_PROXY
+        value: "1"
+      - key: LOG_LEVEL
+        value: info
+      # Cross-site cookies (web and API on different registrable domains). Use `lax` if both share one parent domain.
+      - key: COOKIE_SAMESITE
+        value: none
+      - key: SESSION_TTL_HOURS
+        value: "12"
+      - key: MONGODB_URI # Atlas connection string (mongodb+srv://...), network access must allow Render
+        sync: false
+      - key: JWT_SECRET # >= 32 random chars: `openssl rand -hex 48`
+        sync: false
+      - key: CORS_ORIGINS # https origin(s) of the web app, comma separated, no trailing slash
+        sync: false
+      - key: WEB_BASE_URL # https://www.huurbaken.example (used for links in e-mails)
+        sync: false
+      - key: COOKIE_DOMAIN # optional, e.g. .huurbaken.example when sharing a parent domain
+        sync: false
+      - key: CLOUDINARY_CLOUD_NAME
+        sync: false
+      - key: CLOUDINARY_API_KEY
+        sync: false
+      - key: CLOUDINARY_API_SECRET
+        sync: false
+      - key: RESEND_API_KEY
+        sync: false
+      - key: EMAIL_FROM # verified Resend sender, e.g. Huurbaken <no-reply@huurbaken.example>
+        sync: false
+      - key: ADMIN_NOTIFY_EMAIL
+        sync: false
+
+  # ------------------------------------------------------------------ Web (Next.js) ----------
+  - type: web
+    name: huurbaken-web
+    runtime: node
+    plan: starter
+    buildCommand: npm ci && npm run build:shared && npm run build -w @huurbaken/web
+    startCommand: npm run start -w @huurbaken/web
+    healthCheckPath: /
+    autoDeploy: true
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: NODE_VERSION
+        value: "22"
+      - key: NEXT_PUBLIC_API_URL # public API base, e.g. https://huurbaken-api.onrender.com/api/v1 (check the web app's .env.example for the exact shape)
+        sync: false
+      - key: NEXT_PUBLIC_SITE_URL # https://www.huurbaken.example
+        sync: false
+      - key: API_INTERNAL_URL # server-side target of the same-origin /api/v1 rewrite, e.g. https://huurbaken-api.onrender.com
+        sync: false

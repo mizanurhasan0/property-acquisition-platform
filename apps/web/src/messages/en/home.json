@@ -1,0 +1,159 @@
+{
+  "hero": {
+    "text": "Huurbaken buys rented residential property in Germany directly from owners. You speak with a person, not a platform, and you decide whether and when to continue.",
+    "imageAlt": "Facade of a residential building with pale pilasters and balconies with wrought-iron railings",
+    "lines": ["Your rented", "property, bought", "directly."]
+  },
+  "trust": {
+    "title": "One point of contact, from first message to decision.",
+    "intro": "We are not a brokerage platform and do not publish listings. Huurbaken is a buyer. That keeps the process shorter and the arrangements easier to follow.",
+    "items": {
+      "direct": {
+        "title": "Direct acquisition",
+        "text": "We buy ourselves. No intermediary stands between you and the party taking over your property."
+      },
+      "transparent": {
+        "title": "Transparency",
+        "text": "You know what we do, what we ask of you and what the next step is. No surprises afterwards."
+      },
+      "personal": {
+        "title": "Personal contact",
+        "text": "A dedicated contact who knows your situation and answers your questions calmly."
+      }
+    }
+  },
+  "benefits": {
+    "items": {
+      "contact": {
+        "title": "Direct contact",
+        "text": "You deal with the buyer directly. No links in the chain where information gets lost."
+      },
+      "clarity": {
+        "title": "Clear communication",
+        "text": "Plain language, clear next steps and timely feedback."
+      },
+      "guidance": {
+        "title": "Personal guidance",
+        "text": "We take the time for your situation, even if you only want to explore for now."
+      },
+      "process": {
+        "title": "A straightforward process",
+        "text": "A short enquiry up front. Further documents are only requested when they are needed."
+      }
+    }
+  },
+  "steps": {
+    "title": "Four steps from enquiry to conversation",
+    "intro": "Every step is non-binding. You can stop at any point.",
+    "link": "The process in detail",
+    "items": {
+      "share": {
+        "title": "Share your property details",
+        "text": "Complete the form with the key features of your property and its rental situation."
+      },
+      "review": {
+        "title": "We review your property",
+        "text": "We examine the details carefully and check whether the property fits our acquisition criteria."
+      },
+      "contact": {
+        "title": "Personal contact",
+        "text": "We get in touch through the channel you chose to go through any questions."
+      },
+      "explore": {
+        "title": "Explore the possibilities",
+        "text": "Together we look at which next steps are possible. You set the pace."
+      }
+    }
+  },
+  "types": {
+    "title": "The properties we consider",
+    "intro": "We are interested in rented residential property in Germany. Not sure whether yours fits? Share the details and we will let you know.",
+    "items": {
+      "apartments": {
+        "title": "Apartments",
+        "text": "Rented apartments, individually or several units within one building."
+      },
+      "houses": {
+        "title": "Houses",
+        "text": "Rented single-family homes and other houses with an existing tenancy."
+      },
+      "buildings": {
+        "title": "Residential buildings",
+        "text": "Multi-family houses and complete residential buildings with several tenants."
+      },
+      "other": {
+        "title": "Other",
+        "text": "A mixed-use object or a property that fits none of the categories? Tell us about it and we will look at it personally."
+      }
+    },
+    "hint": "Choose a type to open the form with your choice."
+  },
+  "why": {
+    "title": "Why Huurbaken",
+    "items": {
+      "professional": {
+        "title": "Professional approach",
+        "text": "Careful, restrained and aimed at a good outcome for both sides. No pressure, no sales talk."
+      }
+    },
+    "intro": "A buyer who sits at the table themselves: careful, clear and unhurried.",
+    "badge": "non-binding · personal · direct · "
+  },
+  "faq": {
+    "title": "Frequently asked questions",
+    "disclaimer": "These answers are general information, not legal advice. For your own situation, always consult a notary or independent adviser.",
+    "items": {
+      "rented": {
+        "q": "Can I sell a rented property?",
+        "a": "Yes. In Germany a property can be sold while it is let, and that is exactly the type of property Huurbaken is interested in. Which conditions apply in your case is best discussed with a notary or adviser."
+      },
+      "tenants": {
+        "q": "Do tenants need to move out?",
+        "a": "As a rule, no. Under the German principle \"Kauf bricht nicht Miete\" (§ 566 BGB) the buyer takes over the existing tenancy, so it continues on the same terms. Exceptions are possible, so please seek advice for your specific situation."
+      },
+      "process": {
+        "q": "How does the process work?",
+        "a": "You share your property details through the form. We review them and contact you personally. Then we explore together whether continuing makes sense. Any sale always goes through a notarised deed."
+      },
+      "binding": {
+        "q": "Is submitting property information binding?",
+        "a": "No. Submitting information is non-binding and commits you to nothing. We make no commitments on the basis of it either. Obligations only arise once you decide to continue and agreements are put in writing."
+      },
+      "after": {
+        "q": "What happens after submission?",
+        "a": "You receive a confirmation with a reference number. We look through your details and get in touch through the contact method you chose. We do not name prices or timelines in advance, as these depend on the property and the situation."
+      }
+    }
+  },
+  "closing": {
+    "title": "Would you like to talk it over first?",
+    "text": "Share the details of your property. We will contact you for a calm, personal conversation. No obligations.",
+    "button": "Discuss your property",
+    "secondary": "Or ask your question via contact"
+  },
+  "marquee": {
+    "label": "Our principles"
+  },
+  "quickStart": {
+    "progress": "Step {current} of {total}",
+    "typeQuestion": "What kind of property do you have?",
+    "types": {
+      "apartment": "Apartment",
+      "house": "House",
+      "multi_family": "Residential building",
+      "other": "Other"
+    },
+    "postalQuestion": "What is the property's postcode?",
+    "postalLabel": "German postcode (5 digits)",
+    "postalPlaceholder": "e.g. 10115",
+    "postalError": "Please enter a valid 5-digit postcode.",
+    "next": "Next",
+    "back": "Back",
+    "doneTitle": "Almost done",
+    "doneText": "Finish your enquiry in the full form. We will carry your choices over.",
+    "summaryType": "Property type",
+    "summaryPostal": "Postcode",
+    "cta": "Continue to the form",
+    "note": "Non-binding. Nothing is sent here; your details are only submitted when you send the full form yourself."
+  }
+}

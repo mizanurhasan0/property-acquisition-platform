@@ -1,0 +1,14 @@
+{
+  "required": "Dit veld is verplicht.",
+  "email": "Voer een geldig e-mailadres in.",
+  "phone": "Voer een geldig telefoonnummer in.",
+  "postalCode": "Voer een geldige postcode in (5 cijfers).",
+  "number": "Voer een geldig getal in.",
+  "positive": "Voer een getal groter dan nul in.",
+  "integer": "Voer een geheel getal in.",
+  "tooLarge": "Deze waarde is te groot.",
+  "tooLong": "Deze invoer is te lang.",
+  "year": "Voer een bouwjaar in tussen 1500 en het huidige jaar.",
+  "privacyRequired": "U dient het privacybeleid te accepteren om door te gaan.",
+  "messageTooShort": "Uw bericht is te kort. Voeg wat meer toelichting toe."
+}

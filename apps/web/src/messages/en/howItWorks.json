@@ -1,0 +1,60 @@
+{
+  "header": {
+    "title": "How it works",
+    "intro": "From your first enquiry to a personal conversation in four clear steps. Every step is non-binding."
+  },
+  "steps": {
+    "share": {
+      "title": "Share your property details",
+      "text": "You complete a short form with the address, property type, rental situation and your contact details. Photos and documents are optional and can be added later.",
+      "you": "Your part: fill in the basic details. It takes a few minutes."
+    },
+    "review": {
+      "title": "We review your property",
+      "text": "We study the details and check them against our acquisition criteria. We only ask for more information if it is needed.",
+      "you": "Your part: nothing. We get in touch if we need to know something."
+    },
+    "contact": {
+      "title": "Personal contact",
+      "text": "We contact you by email or phone, as you indicated. There is room in that conversation for all of your questions.",
+      "you": "Your part: share your questions and wishes."
+    },
+    "explore": {
+      "title": "Explore the possibilities",
+      "text": "Together we look at whether continuing makes sense and what it would look like. You decide whether and when to go on.",
+      "you": "Your part: decide at your own pace."
+    }
+  },
+  "stepLabel": "Step {number}",
+  "expect": {
+    "title": "Good to know",
+    "items": {
+      "binding": {
+        "title": "Non-binding",
+        "text": "Submitting your details commits you to nothing, and it commits us to nothing either."
+      },
+      "tenancy": {
+        "title": "Existing tenancies",
+        "text": "In Germany the rule is generally \"Kauf bricht nicht Miete\" (§ 566 BGB): the buyer takes over the running tenancy. Tenants therefore do not have to move out."
+      },
+      "notary": {
+        "title": "Notary",
+        "text": "Buying real estate in Germany takes place through a notarised deed. We recommend getting informed by a notary or adviser beforehand."
+      },
+      "nopromises": {
+        "title": "No prices or timelines promised up front",
+        "text": "They depend on the property and your situation. We only name them once we have reviewed your property."
+      }
+    },
+    "disclaimer": "This page is general information and not legal advice."
+  },
+  "cta": {
+    "title": "Ready to begin?",
+    "text": "The enquiry takes a few minutes.",
+    "button": "Discuss your property"
+  },
+  "timeline": {
+    "title": "Four steps, no surprises.",
+    "intro": "Every step is non-binding. You can stop at any point."
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "brand": {
+    "tagline": "Directe aankoop van verhuurde woningen in Duitsland"
+  },
+  "nav": {
+    "home": "Home",
+    "about": "Over ons",
+    "howItWorks": "Hoe het werkt",
+    "sellProperty": "Uw woning aanbieden",
+    "contact": "Contact",
+    "primary": "Hoofdnavigatie",
+    "footer": "Footernavigatie",
+    "legal": "Juridische pagina's"
+  },
+  "cta": {
+    "discuss": "Bespreek uw woning",
+    "howItWorks": "Bekijk hoe het werkt"
+  },
+  "a11y": {
+    "skipToContent": "Naar de hoofdinhoud",
+    "openMenu": "Menu openen",
+    "closeMenu": "Menu sluiten",
+    "mobileMenu": "Mobiel menu",
+    "logoHome": "Huurbaken, naar de homepage"
+  },
+  "language": {
+    "label": "Taal",
+    "nl": "Nederlands",
+    "en": "English",
+    "switchTo": "Wijzig taal naar {language}"
+  },
+  "footer": {
+    "about": "Huurbaken koopt verhuurde woningen rechtstreeks van eigenaren. Zonder tussenpersonen, met heldere afspraken en persoonlijk contact.",
+    "explore": "Verkennen",
+    "legalTitle": "Juridisch",
+    "privacy": "Privacybeleid",
+    "legal": "Juridische informatie",
+    "rights": "© {year} Huurbaken",
+    "note": "Huurbaken is geen verkoopplatform en toont geen woningaanbod."
+  },
+  "errors": {
+    "notFound": {
+      "code": "404",
+      "title": "Deze pagina bestaat niet.",
+      "text": "De pagina die u zoekt is verplaatst of bestaat niet meer. Ga terug naar de homepage of neem contact met ons op.",
+      "home": "Naar de homepage",
+      "contact": "Neem contact op"
+    },
+    "error": {
+      "title": "Er ging iets mis.",
+      "text": "Er is een onverwachte fout opgetreden. Probeer het opnieuw of ga terug naar de homepage.",
+      "retry": "Opnieuw proberen",
+      "home": "Naar de homepage"
+    }
+  }
+}
